@@ -78,7 +78,7 @@ jobs:
       - run: pnpm --filter @framewright/web exec playwright install --with-deps chromium
       # Speech model files and the speech sample for the captions tests (~45 MB):
       # downloaded from Hugging Face once, then reused while the pinned models stay the same.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             apps/web/e2e/.fixtures/hf-cache
